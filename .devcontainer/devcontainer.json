@@ -1,0 +1,10 @@
+{
+    "name" : "az3166-zephyr",
+    "build": {
+        "dockerfile": "../Dockerfile.az3166",
+        "context": ".."
+    },
+    "workspaceMount": "source=${localWorkspaceFolder},target=/home/med/zephyrproject/az3166_zephyr,type=bind",
+    "workspaceFolder": "/home/med/zephyrproject",
+    "remoteUser": "med"
+}
