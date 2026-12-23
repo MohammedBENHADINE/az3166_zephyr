@@ -1,0 +1,30 @@
+/*
+ * Copyright (c) 2026 Benhadine Mohammed <mohammedbenhadine@gmail.com>
+ *
+ */
+
+/dts-v1/;
+
+#include <st/f4/stm32f412Xg.dtsi>
+
+/{
+    model = "my AZ board of all time";
+    compatible = "monami,my_az";
+	chosen {
+		zephyr,sram = &sram0;
+		zephyr,flash = &flash0;
+	};
+};
+
+&clk_hse {
+    status = "okay";
+    clock-frequency = <26000000>;
+ };
+
+ &rcc {
+	clocks = <&clk_hse>;
+	clock-frequency = <DT_FREQ_M(26)>;
+	ahb-prescaler = <1>;
+	apb1-prescaler = <2>;
+	apb2-prescaler = <1>;
+};

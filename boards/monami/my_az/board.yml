@@ -1,0 +1,6 @@
+board:
+  name: my_az
+  full_name: AZ from MXCHIP
+  vendor: monami
+  socs:
+    - name: stm32f412rx
