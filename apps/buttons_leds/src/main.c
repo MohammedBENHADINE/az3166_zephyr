@@ -5,7 +5,6 @@
 #define SLEEP_TIME_MS   1000
 
 static const struct led_dt_spec led = LED_DT_SPEC_GET(DT_ALIAS(led0));
-static const struct button_dt_spec button_a = BUTTON_DT_SPEC_GET(DT_ALIAS(sw0));
 
 
 static void on_key(struct input_event *evt, void *user_data)
